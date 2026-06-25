@@ -7,4 +7,4 @@ Activity Title: Introduction to Python, Git, and GitHub
 Write 2 to 3 sentences about why Git and GitHub are useful for programming
 students.
 
-Git and GitHub act as a time machine and an online backup system for your programming code, allowing you to fix mistakes easily and share your work with others
+Git and GitHub act as a time machine and an online backup system for your programming code, allowing you to fix mistakes easily and share your work with others"# cpp102-week1-trinidad" 
